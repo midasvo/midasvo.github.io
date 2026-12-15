@@ -12,6 +12,20 @@
 #   post_url:    site-relative path to a blog write-up (optional)
 #   tech:        array of strings (optional)
 
+- name: Gloed
+  tagline: A Dutch Android remote for Home Assistant lights. Give the lamps familiar names on each phone and pick a mood from Quick Settings.
+  year: 2026
+  image: /assets/images/project_thumbnails/gloed.webp
+  image_width: 800
+  image_height: 500
+  image_alt: Gloed on Android with the reading light on and four lighting presets above it
+  url: https://midasvo.nl/gloed/
+  post_url: /blog/gloed
+  tech:
+    - Kotlin
+    - Jetpack Compose
+    - Home Assistant
+
 - name: Ephyra
   tagline: A free, open-source Jellyfin client for Android phones, tablets and Android TV. A fork of Findroid (formerly Findroid CE) with resumable downloads, Dolby Vision direct play, profiles and a TV app built for the remote.
   year: 2026
