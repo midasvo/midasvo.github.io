@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Gloed, or how I ended up writing an Android app for the lights"
+date: 2026-12-15 08:00:00
+categories: blog featured
+permalink: /blog/gloed
+description: "I switched internet providers and the lights stopped working. A few days later I had an Android remote for Home Assistant and some opinions about white light."
+image: /assets/images/gloed/og.png
+image_width: 1200
+image_height: 630
+---
+
+I switched internet providers and the lights stopped working. At least, in Home Assistant. On my phone I had a lovely overview of all the lights in the house, each of them either Unknown or Unavailable.
+
+I run Home Assistant in Docker on my NAS. Zigbee2MQTT runs on a Raspberry Pi. I quite like fiddling with this stuff, so while I was sorting out the network I also ended up looking at the doorbell, the smart meter and the rubbish collection calendar. Which probably gives you some idea of what my Home Assistant dashboard looked like.
+
+What I wanted for my wife was something she could open on her phone to turn the lights on. I wondered if there was an Android app just for the lights. Fairly predictably, I ended up making one.
+
+## What do we call that lamp?
+
+I'd already done quite a bit of the work of naming the lights. Unfortunately I'd done it on the dashboard. The first time I connected [Gloed](/gloed/) I could switch a light on just fine, assuming I could work out which one it was.
+
+Home Assistant lets you put a different name on a dashboard card. So Gloed looks for a card that points to the same light and borrows the name if it's plain text. If you've got a template in there it leaves it alone. You can also just call a lamp "Bank" (sofa) on your phone. The next time I decide to rearrange the dashboard, it'll still be called Bank.
+
+## Ik wil alles zien
+
+That's how I described the button I wanted. "I want to see everything." Turn the lights all the way up and give me the coolest white the bulbs can manage. The button says Helder. A bit shorter.
+
+The fun bit was switching back to Film. It turns out a very white light at 15% is still a very white light. So Film now asks for 2300 K as well, and Gezellig goes to 2700 K at 45%. Each bulb gets as close as it can. If all it can do is dim, that's fine too.
+
+![Two lights selected for Film, with four other lamps left alone](/assets/images/gloed/film.png){: width="400" height="889" style="max-width:100%;height:auto" }
+
+There's a small detail here that I like. Say I want to dim the lights around the sofa and leave the light over the table alone. I pick those lamps once and Gloed remembers them for Film. The one button that forgets my selection every time is Alles uit. I want to see what's still on tonight. What I happened to switch off yesterday is anyone's guess.
+
+## Next to the torch
+
+After adding widgets I took a screenshot of the panel you get when you swipe down on Android. There's already a button there for the torch. Seemed like a good place for the lights in the house as well.
+
+You can now add Gloed to Quick Settings. Tapping the little sun opens the four buttons. You still get to check which lights you're about to switch off, which I think is worth the extra tap if somebody else is still reading.
+
+[Gloed 0.1.0 is out](/gloed/). It's in Dutch, and you'll need Android 8 or newer and a Home Assistant server you can reach over HTTPS. If you're curious, there's a lamp in the app you can play with before logging in.
