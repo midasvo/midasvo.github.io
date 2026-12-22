@@ -62,7 +62,7 @@
   image_width: 800
   image_height: 500
   image_alt: "nec.quest's Dutch landing page: the question “Welke NEC-er ben jij?” under a red, green and black striped shield, with a Start de quiz button and NL, EN and Japanese language switches"
-  url: https://nec.quest
+  url: https://knvbeker-2026.nec.quest
   post_url: /blog/nec-quest
   tech:
     - SvelteKit
