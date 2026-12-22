@@ -15,7 +15,9 @@ if (player.id === 71 /* Dirk Proper */ || player.id === 30 /* Bryan Linssen */) 
 }
 ```
 
-This is [nec.quest](https://nec.quest).
+This is [nec.quest](https://knvbeker-2026.nec.quest).
+
+*Update, December 2026: the quiz moved to [knvbeker-2026.nec.quest](https://knvbeker-2026.nec.quest). [nec.quest](https://nec.quest) itself is now a start page for my NEC side projects.*
 
 ## The setup
 
@@ -103,4 +105,4 @@ The 2200ms "calculating your result" spinner is pure theater. The match is deter
 
 Zero tests. 113 commits. Fine for a two-week ship. Not fine for anything that stays alive, and this one is still live.
 
-[nec.quest](https://nec.quest). Take the quiz.
+[knvbeker-2026.nec.quest](https://knvbeker-2026.nec.quest). Take the quiz.
