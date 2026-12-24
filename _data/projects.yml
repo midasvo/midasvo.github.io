@@ -12,6 +12,22 @@
 #   post_url:    site-relative path to a blog write-up (optional)
 #   tech:        array of strings (optional)
 
+- name: feed.nec.quest
+  tagline: Every stretch of NEC Nijmegen talk in Dutch football podcasts on one timeline, with the episode and the minute it starts. A pipeline transcribes the episodes and finds the NEC minutes.
+  year: 2026
+  image: /assets/images/project_thumbnails/feed-nec-quest.webp
+  image_width: 800
+  image_height: 500
+  image_alt: The feed.nec.quest timeline with a card for a podcast episode, the time the NEC talk starts and a summary of it
+  url: https://feed.nec.quest
+  post_url: /blog/feed-nec-quest
+  tech:
+    - Rust
+    - whisper.cpp
+    - Claude Haiku
+    - SvelteKit
+    - SQLite
+
 - name: Gloed
   tagline: A Dutch Android remote for Home Assistant lights. Give the lamps familiar names on each phone and pick a mood from Quick Settings.
   year: 2026
